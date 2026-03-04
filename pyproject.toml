@@ -1,0 +1,32 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "soc"
+version = "0.0.1"
+description = "This project analyzes the internal and external factors impacting the range of electric buses in public transport using machine learning. It aims to identify key drivers of battery performance and energy consumption to improve operational efficiency and planning for electric bus fleets."
+authors = [
+  { name = "Louis BARHTHELEMY" },
+]
+
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    
+]
+requires-python = "~=3.10.0"
+
+
+[tool.ruff]
+line-length = 99
+src = ["soc"]
+include = ["pyproject.toml", "soc/**/*.py"]
+
+[tool.ruff.lint]
+extend-select = ["I"]  # Add import sorting
+
+[tool.ruff.lint.isort]
+known-first-party = ["soc"]
+force-sort-within-sections = true
+
